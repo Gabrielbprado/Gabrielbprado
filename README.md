@@ -5,7 +5,7 @@
 
 **Português** · [English](README.en.md)
 
-Estagiário de IA na **Resolv** e bolsista FAPESP de Iniciação Tecnológica no **CanaValor**. Curso Desenvolvimento de Software Multiplataforma na Fatec Taquaritinga, onde cofundei o **VETOR**, grupo de pesquisa em desenvolvimento regional e inovação, e participo do **NAIA**, Núcleo de Aplicação em Inteligência Artificial.
+Engenheiro de IA na **Resolv** e bolsista FAPESP de Iniciação Tecnológica no **CanaValor**. Curso Desenvolvimento de Software Multiplataforma na Fatec Taquaritinga, onde cofundei o **VETOR**, grupo de pesquisa em desenvolvimento regional e inovação, e participo do **NAIA**, Núcleo de Aplicação em Inteligência Artificial.
 
 <div align="center">
 
