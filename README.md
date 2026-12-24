@@ -1,68 +1,55 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Gabriel Prado, engenharia de IA e sistemas com LLM">
+</picture>
 
-<img align="center" style="margin-bottom:100px" width=100% src="Banner.svg" />
-&nbsp;&nbsp;&nbsp;
+**Português** · [English](README.en.md)
 
+Estagiário de IA na **Resolv** e bolsista FAPESP de Iniciação Tecnológica no **CanaValor**. Curso Desenvolvimento de Software Multiplataforma na Fatec Taquaritinga, onde cofundei o **VETOR**, grupo de pesquisa em desenvolvimento regional e inovação, e participo do **NAIA**, Núcleo de Aplicação em Inteligência Artificial.
 
-<div align="center"><h2>🚀 Languages and Tools</h2></div>
+[LinkedIn](https://linkedin.com/in/gabriel-bprado) · [Instagram](https://www.instagram.com/gabrielb_prado/) · [E-mail](mailto:gabriel.b.prado13@gmail.com)
 
-  <p align="center">
-    <img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" title="C#" alt="C#" />
-    <img width="25" height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" />
-    <img height="25" src="https://github.com/leandrocgsi/leandrocgsi/blob/main/svg_logos/nodejs.png" title="Node JS" alt="Node JS">
-    <img height="25" src="https://raw.githubusercontent.com/leandrocgsi/leandrocgsi/2331dded51784b78b8b66fd83037b2f2e28943e3/svg_logos/docker_logo.svg" title="Docker" alt="Docker" />
-    <img height="25" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" title="Terminal" alt="Terminal">
-    <img width="25" height="25" src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" title="Postman" alt="Postman" />
-    <img width="25" height="25" src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" title="MySQL" alt="MySQL"/>
-    <img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" title="GIT" alt="GIT">
-    <img width="25" height="25" src="https://raw.githubusercontent.com/leandrocgsi/leandrocgsi/main/svg_logos/angularjs-original.svg" title="Angular JS" alt="Angular" />
-  </p>
-  <div align="center"><h2>🦾 Skills</h2></div>
-  
-  <p align="center"> 
-  <img src= "https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white" />
-  <img src="https://img.shields.io/badge/microsoft%20azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
-</p>
+## Agora
 
-  <div align="center"><h2>📈 Data</h2></div>
-  
-   <p align="center">         
-   <img align="center" alt="Databricks" height="40" width="50" src="https://cdn.brandfetch.io/idSUrLOWbH/theme/dark/symbol.svg?c=1dxbfHSJFAPEGdCLU4o5B" />
-   <img align="center" alt="Power BI" height="40" width="50" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" />
-   <img align="center" alt="PySpark" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" />
-  
-  
-  
+- Pesquisando visão computacional aplicada ao agro no CanaValor
+- Construindo sistemas com LLM e agentes
+- Ensinando no [Aprenda React + IA](https://curso-react-code.web.app), curso de extensão gratuito com 80 horas e 10 projetos práticos, como instrutor voluntário
+- Organizando a candidatura para um AWS Student Builder Group na Fatec Taquaritinga
+- Avaliando a próxima certificação: AI-200 ou GH-600
 
+## Projetos
 
+| Projeto | O que é |
+|:--|:--|
+| [**CanaValor**](https://github.com/Gabrielbprado/canavalor-fapesp) | Quantifica perdas na colheita mecanizada de cana e estima quanto valem. O repositório traz o protótipo, com dados sintéticos.<br>`TypeScript` `Python` `Visão computacional` |
+| [**ordo**](https://github.com/Gabrielbprado/ordo) | Organiza arquivos no Linux com IA: o modelo só classifica, e toda movimentação é auditável e reversível. Open source, em desenvolvimento.<br>`Python` `LLM` `Apache-2.0` |
+| [**Mapa da FITA**](https://github.com/Gabrielbprado/mapa-fita-fatec-taquaritinga) | Mapa virtual da 4ª FITA na Fatec Taquaritinga, com rotas e passeio 3D feito de fotos. [Abrir o mapa](https://gabrielbprado.github.io/mapa-fita-fatec-taquaritinga/).<br>`JavaScript` `Leaflet` `Pannellum` |
 
+### Pesquisa e outros
 
+- **Smart Schedule:** gera e otimiza horários de professores com CSP e Simulated Annealing. FastAPI e React.
+- **ParticleAI:** pesquisa de um sensor de contaminação do óleo hidráulico de colhedoras de cana. ESP32 e sensor óptico.
+- **LARA:** robô de baixo custo para colher laranjas, em construção. Arduino e ESP32-CAM.
 
-<br>
-   <div align="center"><h2>⚡ Github Status</h2></div>
-  
-  <div align="center">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabrielbprado&show_icons=true&hide_border=true&layout=compact&langs_count=8&theme=default"/>  
-    <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Gabrielbprado&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=default" />
-  </div>
+## Stack
 
-<br>
-<br>
-   <div align="center"><h2>☎️ Contact</h2></div>
-  
-  <div align="center">
-    <a href = "https://www.linkedin.com/in/gabriel-prado-75730929a/"><img height="35em" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>  
-    <a href = "https://www.instagram.com/gabrielb_prado/"><img height="35em" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>  
-    <a href = "mailto:gabriel.b.prado13@gmail.com?subject=Ol%C3%A1+Vim+Pelo+Github"><img height="35em" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>  
-    
-    
+| Área | Ferramentas |
+|:--|:--|
+| **Linguagens** | C#, Python, JavaScript |
+| **IA e LLM** | RAG, LangGraph, CrewAI, LiteLLM, Qdrant, Azure AI Foundry, MCP |
+| **Backend** | FastAPI, .NET 8 |
+| **Frontend** | React, Vite |
+| **Dados** | PostgreSQL, PostGIS, Redis, Supabase |
+| **Infra** | Docker, GitHub Actions, Azure, Linux |
+| **Visão e IoT** | Detecção de objetos, OCR, ESP32, Arduino |
 
-  </div>
+## Formação e certificações
 
-<br>
+- **Fatec Taquaritinga:** Tecnólogo em Desenvolvimento de Software Multiplataforma, conclusão prevista para dezembro de 2027
+- **Programa AMS, Centro Paula Souza:** desde 2023, com etapa técnica na Etec Dr. Adail Nunes da Silva
+- **Microsoft:** AI-103 (2026), AI-900 (2026), AZ-900 (2025) e Pro Badge GitHub Copilot, nível Proficient (2026)
+- **DIO:** Campus Expert Ambassador
 
+---
 
-
-
-
- 
-
+Fora do código: Minecraft, animes, Hora de Aventura e Steven Universe.
